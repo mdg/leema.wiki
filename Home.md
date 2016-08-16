@@ -1,3 +1,3 @@
 Welcome to the Leema wiki!
 
-<Leema Failure Propagation>
+[Failure Propagation](https://github.com/mdg/leema/wiki/Failure-Propagation)
